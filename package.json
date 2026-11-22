@@ -1,6 +1,6 @@
 {
   "name": "shiplog",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "bin": { "shiplog": "dist/cli.js" },
   "scripts": { "build": "tsc", "test": "node --test dist/test" },
   "devDependencies": { "typescript": "^5.6.0" }
