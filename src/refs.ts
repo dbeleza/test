@@ -11,7 +11,7 @@ export function parseRefs(output: string): Ref[] {
     .filter((line) => line.length > 0)
     .map((line) => {
       const [name, hash, ...date] = line.split(" ");
-      return { name, hash, date: new Date(date.join(" ")) };
+      return { name, hash, date: date.length ? new Date(date.join(" ")) : undefined };
     });
 }
 
