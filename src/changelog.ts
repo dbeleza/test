@@ -7,7 +7,7 @@ export interface Options {
 }
 
 export function buildChangelog(refs: Ref[], options: Options): string {
-  const tags = tagsOnly(refs);
+  const tags = tagsOnly(refs).sort((a, b) => b.name.localeCompare(a.name));
   const sections = tags.map((tag, index) => {
     const range = index + 1 < tags.length ? `${tags[index + 1].name}..${tag.name}` : tag.name;
     const subjects = run(["log", "--format=%s", range]).split("\n").filter(Boolean);
