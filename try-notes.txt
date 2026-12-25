@@ -1,3 +1,3 @@
 Line one
-Line two
+Line two, from the base
 Line three
